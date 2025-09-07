@@ -131,6 +131,14 @@ Try these natural language queries in the chat UI:
 
 ---
 
+## 📚 Documentation
+
+- REST API Reference: `docs/REST_API.md`
+- Module Reference: `docs/Module_Reference.md`
+- Frontend Guide: `docs/Frontend.md`
+
+---
+
 ## 📂 Exported Data (Optional)
 
 Run the following script to export current database contents into JSON files:
